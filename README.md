@@ -12,8 +12,6 @@ Built for **Graph Hacks (FalkorDB x WeMakeDevs)**. This submission enters:
 
 ## Live demo
 
-**Try Company Brain:** [terminatorcompanybrain.streamlit.app](https://terminatorcompanybrain.streamlit.app/)
-
 **Watch the full demo:** [Company Brain: FalkorDB Graph Hacks Demo](https://app.trupeer.ai/view/GQXOsufUc/company-brain-falkor-db-graph-hacks-demo)
 
 The public demo runs on Streamlit Community Cloud and connects to a managed FalkorDB Cloud instance. Its
